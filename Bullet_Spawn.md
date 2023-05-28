@@ -14,8 +14,6 @@ Add these nodes to `projectile` node
 
 There is also a mod setting to turn this behavior off so the user is not forced to use it.
 
-There is some support to spawn stuffable things, but it's a WIP.
-
 Athena Framework has a similar projectile that you may want to check out as they have different behavior. [Link](https://github.com/SmArtKar/AthenaFramework/wiki/Spawner-Projectiles)
 
 Code Lineage: Combat Extended was referenced, which is an open source mod.
