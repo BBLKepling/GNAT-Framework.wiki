@@ -9,3 +9,5 @@ The Harmony patches included in this framework are optional and need to be enabl
     </features>
   </GNATFramework.ModFeatureDef>
 ```
+
+Code Lineage: ModFeatureDef is basically a copy of the ModDef from legodude17's Multi Verb Combat Framework, though significantly simplified.
