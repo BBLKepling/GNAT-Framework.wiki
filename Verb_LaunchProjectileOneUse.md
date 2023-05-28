@@ -4,3 +4,5 @@ Just change the verbClass to use:
 ```
 <verbClass>GNATFramework.Verb_LaunchProjectileOneUse</verbClass>
 ```
+
+Code Lineage: The Simple Sidearms Harmony patch for Verb_LaunchProjectileOneUse is an exact copy of the patch from Simple Sidearms for Verb_ShootOneUse. Since it's for compatibility between mods I'm not sure how to not directly copy in this case.
